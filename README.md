@@ -25,7 +25,7 @@ React · React Native · TypeScript ·Next.js
 | **NestFinder Pro** | Real-estate listings platform for Nigeria, with a rate-limited, cached API. | [nestfinder-real-estate-ljlj.vercel.app](https://nestfinder-real-estate-ljlj.vercel.app) | [Client](https://github.com/Chloetrini/nestfinder-real-estate) · [API](https://github.com/Chloetrini/nestfinder-backend) |
 | **UDESport** | Football scouting and player placement academy site. Built solo for a client. | [udesportsmgt.com](https://udesportsmgt.com) | [Client](https://github.com/Chloetrini/udesports-client) · [API](https://github.com/Chloetrini/udesports-server) |
 | **Ziki** | AI agent marketplace where people and AI agents build and ship products together. Built with the team at Emerj LLC. | [ziki.dev](https://ziki.dev) | n/a |
-| **Start.ng app** | Worked with a team on the product concept, design, frontend and backend, from idea to launch. | n/a | n/a |
+| **Start.ng app** | Worked with a team on the product concept, design, frontend and backend, from idea to launch. |[ start.ng](https://start.ng/) | n/a |
 
 ## Tech stack
 
