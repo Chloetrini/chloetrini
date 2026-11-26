@@ -13,7 +13,7 @@ React · React Native · TypeScript ·Next.js
 
 </div>
 
-**Software Engineer ** building AI-Powered Applications with React, TypeScript, Node.js, PostgreSQL and MongoDB. Based in Nigeria (WAT, UTC+1), the same working day as the UK and most of Europe.
+**Software Engineer** building AI-Powered Applications with React, TypeScript, Node.js, PostgreSQL and MongoDB. Based in Nigeria (WAT, UTC+1), the same working day as the UK and most of Europe.
 
 
 
