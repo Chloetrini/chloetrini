@@ -4,7 +4,7 @@
 
 # Trinity Chloe Egbukwu
 
-### Software developer
+### Software Engineer 
 
 React · React Native · TypeScript ·Next.js
 · Node.js · Python · PostgreSQL · MongoDB 
